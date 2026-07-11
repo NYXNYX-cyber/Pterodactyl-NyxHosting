@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-success: #22c55e;
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-warning: #f59e0b;
+
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-border: var(--border);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+
+  --color-modrinth: #00af5c;
+  --color-curseforge: #f16436;
+
+  --color-sidebar: var(--sidebar);
+  --color-topbar: var(--topbar);
+
+  --color-console-bg: var(--console-bg);
+  --color-console-input: var(--console-input);
+  --color-console-info: var(--console-info);
+  --color-console-warn: var(--console-warn);
+  --color-console-error: var(--console-error);
+  --color-console-command: var(--console-command);
+  --color-console-system: var(--console-system);
+  --color-console-chat: var(--console-chat);
+  --color-console-muted: var(--console-muted);
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --background: #f9fafb;
+  --foreground: #111827;
+  --surface: #ffffff;
+  --surface-alt: #f3f4f6;
+  --border: #d1d5db;
+  --text-primary: #111827;
+  --text-muted: #6b7280;
+  --sidebar: #111827;
+  --topbar: #ffffff;
+
+  --console-bg: #0d1117;
+  --console-input: #161b22;
+  --console-info: #e6edf3;
+  --console-warn: #d29922;
+  --console-error: #f85149;
+  --console-command: #7ee787;
+  --console-system: #f0c93e;
+  --console-chat: #a5d6ff;
+  --console-muted: #6e7681;
+}
+
+.dark {
+  --background: #0b0f14;
+  --foreground: #f9fafb;
+  --surface: #111827;
+  --surface-alt: #1f2937;
+  --border: #374151;
+  --text-primary: #f9fafb;
+  --text-muted: #9ca3af;
+  --sidebar: #0b0f14;
+  --topbar: #111827;
+
+  --console-bg: #0d1117;
+  --console-input: #0d1117;
+  --console-info: #e6edf3;
+  --console-warn: #d29922;
+  --console-error: #f85149;
+  --console-command: #7ee787;
+  --console-system: #f0c93e;
+  --console-chat: #a5d6ff;
+  --console-muted: #6e7681;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4b5563;
+  }
+}

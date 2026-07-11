@@ -1,0 +1,76 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  username     String   @unique
+  passwordHash String   @map("password_hash")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@map("users")
+}
+
+model InstallJob {
+  id           String    @id @default(cuid())
+  serverUuid   String
+  userId       String
+  type         String
+  source       String
+  projectId    String
+  versionId    String
+  fileName     String
+  targetDir    String
+  status       String    @default("queued")
+  errorMessage String    @default("")
+  createdAt    DateTime  @default(now())
+  completedAt  DateTime?
+
+  @@map("install_jobs")
+}
+
+model ContentCache {
+  id           String   @id @default(cuid())
+  source       String
+  projectId    String
+  name         String
+  author       String
+  description  String
+  iconUrl      String   @default("")
+  downloads    Int      @default(0)
+  follows      Int      @default(0)
+  lastUpdatedAt DateTime
+  cachedAt     DateTime @default(now())
+
+  @@unique([source, projectId])
+  @@map("content_cache")
+}
+
+model Favorite {
+  id        String @id @default(cuid())
+  userId    String
+  source    String
+  projectId String
+
+  @@unique([userId, source, projectId])
+  @@map("favorites")
+}
+
+model EggWhitelistEntry {
+  id          Int     @id @default(autoincrement())
+  nestId      Int
+  eggId       Int
+  displayName String
+  category    String  @default("java")
+  crossplay   Boolean @default(false)
+  eggSlug     String  @default("")
+
+  @@map("egg_whitelist")
+}

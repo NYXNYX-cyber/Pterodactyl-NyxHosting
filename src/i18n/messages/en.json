@@ -1,0 +1,258 @@
+{
+  "login": {
+    "title": "Sign in to NYX Hosting Panel",
+    "subtitle": "Enter your account credentials",
+    "emailLabel": "Email",
+    "emailPlaceholder": "email@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "apiKeyLabel": "API Key",
+    "apiKeyPlaceholder": "ptlc_xxxxxxxxxxxxxxxxxxxx",
+    "submit": "Sign In",
+    "submitting": "Verifying...",
+    "error": {
+      "invalidKey": "Invalid API key. Please check again.",
+      "invalidCredentials": "Invalid email or password.",
+      "networkError": "Connection failed. Try again."
+    }
+  },
+  "sidebar": {
+    "servers": "My Servers",
+    "selectServer": "Select server...",
+    "console": "Console",
+    "plugins": "Plugin Store",
+    "mods": "Mods",
+    "modpacks": "Modpacks",
+    "resourcepacks": "Resourcepacks",
+    "addons": "Bedrock Addons",
+    "eggChanger": "Egg Changer",
+    "files": "File Manager",
+    "databases": "Databases",
+    "schedules": "Schedules",
+    "users": "Users",
+    "backups": "Backups",
+    "network": "Network",
+    "startup": "Startup",
+    "logout": "Logout"
+  },
+  "topbar": {
+    "searchPlaceholder": "Search servers..."
+  },
+  "banner": {
+    "text": "Don't forget to backup your server data regularly",
+    "dismiss": "Dismiss"
+  },
+  "console": {
+    "commandPlaceholder": "Type a command...",
+    "waiting": "Waiting for server to start...",
+    "disconnected": "Connection lost. Reconnecting...",
+    "reconnectFailed": "Failed to reconnect. Click Reload.",
+    "reload": "Reload",
+    "sendCommand": "Send command",
+    "status": {
+      "running": "Running",
+      "offline": "Offline",
+      "starting": "Starting",
+      "stopping": "Stopping"
+    },
+    "power": {
+      "start": "Start",
+      "restart": "Restart",
+      "stop": "Stop",
+      "kill": "Kill"
+    },
+    "stats": {
+      "cpu": "CPU",
+      "ram": "RAM",
+      "disk": "Disk",
+      "uptime": "Uptime",
+      "networkIn": "RX",
+      "networkOut": "TX",
+      "charts": "Performance Charts"
+    }
+  },
+  "plugins": {
+    "title": "Plugin Store",
+    "searchPlaceholder": "Search plugins...",
+    "emptySearch": "No plugins found. Try different keywords.",
+    "empty": "No plugins available.",
+    "installing": "Installing...",
+    "installed": "Installed",
+    "failedInstall": "Failed to install plugin. Try again.",
+    "successInstall": "Plugin installed successfully!"
+  },
+  "mods": {
+    "title": "Mods",
+    "searchPlaceholder": "Search mods...",
+    "emptySearch": "No mods found. Try different keywords.",
+    "empty": "No mods available.",
+    "installing": "Installing...",
+    "installed": "Installed",
+    "failedInstall": "Failed to install mod. Try again.",
+    "successInstall": "Mod installed successfully!"
+  },
+  "modpacks": {
+    "title": "Modpacks",
+    "searchPlaceholder": "Search modpacks...",
+    "emptySearch": "No modpacks found. Try different keywords.",
+    "empty": "No modpacks available.",
+    "installing": "Installing...",
+    "installed": "Installed",
+    "failedInstall": "Failed to install modpack. Try again.",
+    "successInstall": "Modpack installed successfully!"
+  },
+  "resourcepacks": {
+    "title": "Resourcepacks",
+    "searchPlaceholder": "Search resourcepacks...",
+    "emptySearch": "No resourcepacks found. Try different keywords.",
+    "empty": "No resourcepacks available.",
+    "installing": "Installing...",
+    "installed": "Installed",
+    "failedInstall": "Failed to install resourcepack. Try again.",
+    "successInstall": "Resourcepack installed successfully!"
+  },
+  "addons": {
+    "title": "Bedrock Addons",
+    "searchPlaceholder": "Search addons...",
+    "emptySearch": "No addons found. Try different keywords.",
+    "empty": "No addons available.",
+    "installing": "Installing...",
+    "installed": "Installed",
+    "failedInstall": "Failed to install addon. Try again.",
+    "successInstall": "Addon installed successfully!"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "save": "Save",
+    "empty": "No data",
+    "offline": "Offline",
+    "running": "Running",
+    "starting": "Starting",
+    "stopping": "Stopping",
+    "installed": "Installed"
+  },
+  "files": {
+    "title": "File Manager",
+    "empty": "This directory is empty",
+    "error": "Failed to load files",
+    "name": "Name",
+    "size": "Size",
+    "modified": "Modified",
+    "edit": "Edit File",
+    "save": "Save",
+    "saving": "Saving...",
+    "upload": "Upload",
+    "create": "Create",
+    "createFolder": "Create Folder",
+    "rename": "Rename",
+    "delete": "Delete",
+    "download": "Download",
+    "confirmDelete": "Delete \"{name}\"? This action cannot be undone."
+  },
+  "backups": {
+    "title": "Backups",
+    "empty": "No backups yet",
+    "create": "Create Backup",
+    "delete": "Delete Backup",
+    "download": "Download",
+    "name": "Backup Name",
+    "size": "Size",
+    "status": "Status",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "failed": "Failed",
+    "locked": "Locked",
+    "ignoredFiles": "Ignored Files",
+    "lockedDescription": "Locked backups cannot be deleted"
+  },
+  "schedules": {
+    "title": "Schedules",
+    "empty": "No schedules yet",
+    "create": "Create Schedule",
+    "delete": "Delete Schedule",
+    "name": "Schedule Name",
+    "active": "Active",
+    "onlyWhenOnline": "Only when online",
+    "nextRun": "Next",
+    "lastRun": "Last",
+    "never": "Never",
+    "addTask": "Add Task",
+    "tasks": "Tasks",
+    "taskAction": "Action",
+    "taskPayload": "Payload",
+    "taskDelay": "Delay (seconds)"
+  },
+  "startup": {
+    "title": "Startup",
+    "dockerImage": "Docker Image",
+    "startupCommand": "Startup Command",
+    "egg": "Egg",
+    "variableKey": "Key",
+    "variableValue": "Value",
+    "variableDescription": "Description",
+    "saveVariable": "Save",
+    "serverJarLocked": "Use Egg Changer to switch server JAR"
+  },
+  "users": {
+    "title": "Users",
+    "empty": "No subusers yet",
+    "add": "Add Subuser",
+    "edit": "Edit Permissions",
+    "delete": "Delete Subuser",
+    "email": "Email",
+    "permissions": "Permissions"
+  },
+  "network": {
+    "title": "Network",
+    "aliases": "Alias",
+    "primary": "Primary",
+    "setPrimary": "Set as Primary",
+    "notes": "Notes",
+    "notesPlaceholder": "Add notes...",
+    "notesSaved": "Notes saved"
+  },
+  "databases": {
+    "title": "Databases",
+    "empty": "No databases yet",
+    "create": "Create Database",
+    "delete": "Delete Database",
+    "resetPassword": "Reset Password",
+    "name": "Database Name",
+    "remote": "Remote Host",
+    "host": "Host",
+    "username": "Username",
+    "password": "Password",
+    "copied": "Copied!",
+    "newPassword": "New password: {password}",
+    "confirmDelete": "Database {name} and all its data will be permanently deleted."
+  },
+  "eggChanger": {
+    "title": "Egg Changer",
+    "subtitle": "Choose the server type you want to use.",
+    "all": "All",
+    "changeEgg": "Change Egg",
+    "category": {
+      "java-plugin": "Plugin",
+      "java-modded": "Modded",
+      "java-modpack": "Modpack",
+      "java-hybrid": "Hybrid",
+      "bedrock": "Bedrock",
+      "crossplay": "Crossplay",
+      "proxy": "Proxy"
+    },
+    "warning": {
+      "title": "Change Egg to {name}",
+      "description": "Changing the egg will REINSTALL the server and may delete all files. Make sure you have backed up important data before proceeding.",
+      "checkbox": "I have backed up server data and understand that all files may be deleted",
+      "cancel": "Cancel",
+      "confirm": "Change Egg",
+      "changing": "Changing..."
+    },
+    "empty": "No eggs available for this category.",
+    "success": "Server successfully changed to {name}. Server will be reinstalled.",
+    "error": "Failed to change egg. Server unchanged."
+  }
+}

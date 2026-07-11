@@ -1,0 +1,55 @@
+import type { MockServer } from "./types";
+
+export const mockServers: MockServer[] = [
+  {
+    uuid: "abc123",
+    identifier: "abc123",
+    name: "Minecraft Survival SMP",
+    description: "Server survival vanilla dengan beberapa plugin QoL",
+    node: "Node1",
+    limits: { memory: 4096, swap: 0, disk: 10240, io: 500, cpu: 200 },
+    feature_limits: { databases: 5, allocations: 5, backups: 3 },
+    is_owner: true,
+    status: "running",
+    egg: "Paper 1.21",
+    mc_version: "1.21",
+    allocation: "10.10.1.21:25565",
+  },
+  {
+    uuid: "def456",
+    identifier: "def456",
+    name: "Creative Build Server",
+    description: "Server creative mode untuk building",
+    node: "Node1",
+    limits: { memory: 2048, swap: 0, disk: 5120, io: 500, cpu: 100 },
+    feature_limits: { databases: 3, allocations: 3, backups: 2 },
+    is_owner: false,
+    status: "offline",
+    egg: "Paper 1.20.4",
+    mc_version: "1.20.4",
+    allocation: "10.10.1.21:25566",
+  },
+  {
+    uuid: "ghi789",
+    identifier: "ghi789",
+    name: "Modded Forge Server",
+    node: "Node1",
+    limits: { memory: 8192, swap: 2048, disk: 20480, io: 500, cpu: 300 },
+    feature_limits: { databases: 5, allocations: 5, backups: 5 },
+    is_owner: true,
+    status: "running",
+    egg: "Forge 1.20.1",
+    mc_version: "1.20.1",
+    allocation: "10.10.1.21:25567",
+  },
+];
+
+export const mockAccount = {
+  id: 1,
+  admin: false,
+  username: "nyxhostingadmin",
+  email: "admin@nyxhosting.com",
+  first_name: "NYX",
+  last_name: "Admin",
+  language: "en",
+};

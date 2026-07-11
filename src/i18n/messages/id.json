@@ -1,0 +1,258 @@
+{
+  "login": {
+    "title": "Masuk ke NYX Hosting Panel",
+    "subtitle": "Masukkan kredensial akun Anda",
+    "emailLabel": "Email",
+    "emailPlaceholder": "email@contoh.com",
+    "passwordLabel": "Kata Sandi",
+    "passwordPlaceholder": "Masukkan kata sandi",
+    "apiKeyLabel": "API Key",
+    "apiKeyPlaceholder": "ptlc_xxxxxxxxxxxxxxxxxxxx",
+    "submit": "Masuk",
+    "submitting": "Memverifikasi...",
+    "error": {
+      "invalidKey": "API key tidak valid. Periksa kembali.",
+      "invalidCredentials": "Email atau kata sandi salah.",
+      "networkError": "Gagal terhubung. Coba lagi."
+    }
+  },
+  "sidebar": {
+    "servers": "Server Saya",
+    "selectServer": "Pilih server...",
+    "console": "Konsol",
+    "plugins": "Plugin Store",
+    "mods": "Mods",
+    "modpacks": "Modpacks",
+    "resourcepacks": "Resourcepacks",
+    "addons": "Bedrock Addons",
+    "eggChanger": "Egg Changer",
+    "files": "File Manager",
+    "databases": "Database",
+    "schedules": "Jadwal",
+    "users": "Pengguna",
+    "backups": "Backup",
+    "network": "Jaringan",
+    "startup": "Startup",
+    "logout": "Keluar"
+  },
+  "topbar": {
+    "searchPlaceholder": "Cari server..."
+  },
+  "banner": {
+    "text": "Jangan lupa backup data server secara berkala",
+    "dismiss": "Tutup"
+  },
+  "console": {
+    "commandPlaceholder": "Ketik perintah...",
+    "waiting": "Menunggu server untuk memulai...",
+    "disconnected": "Koneksi terputus. Mencoba menyambungkan kembali...",
+    "reconnectFailed": "Gagal menyambung. Klik Muat Ulang.",
+    "reload": "Muat Ulang",
+    "sendCommand": "Kirim perintah",
+    "status": {
+      "running": "Berjalan",
+      "offline": "Offline",
+      "starting": "Memulai",
+      "stopping": "Menghentikan"
+    },
+    "power": {
+      "start": "Mulai",
+      "restart": "Restart",
+      "stop": "Hentikan",
+      "kill": "Paksa Hentikan"
+    },
+    "stats": {
+      "cpu": "CPU",
+      "ram": "RAM",
+      "disk": "Disk",
+      "uptime": "Uptime",
+      "networkIn": "RX",
+      "networkOut": "TX",
+      "charts": "Grafik Performa"
+    }
+  },
+  "plugins": {
+    "title": "Plugin Store",
+    "searchPlaceholder": "Cari plugin...",
+    "emptySearch": "Tidak ada plugin ditemukan. Coba kata kunci lain.",
+    "empty": "Tidak ada plugin tersedia.",
+    "installing": "Memasang...",
+    "installed": "Terpasang",
+    "failedInstall": "Gagal memasang plugin. Coba lagi.",
+    "successInstall": "Plugin berhasil dipasang!"
+  },
+  "mods": {
+    "title": "Mods",
+    "searchPlaceholder": "Cari mod...",
+    "emptySearch": "Tidak ada mod ditemukan. Coba kata kunci lain.",
+    "empty": "Tidak ada mod tersedia.",
+    "installing": "Memasang...",
+    "installed": "Terpasang",
+    "failedInstall": "Gagal memasang mod. Coba lagi.",
+    "successInstall": "Mod berhasil dipasang!"
+  },
+  "modpacks": {
+    "title": "Modpacks",
+    "searchPlaceholder": "Cari modpack...",
+    "emptySearch": "Tidak ada modpack ditemukan. Coba kata kunci lain.",
+    "empty": "Tidak ada modpack tersedia.",
+    "installing": "Memasang...",
+    "installed": "Terpasang",
+    "failedInstall": "Gagal memasang modpack. Coba lagi.",
+    "successInstall": "Modpack berhasil dipasang!"
+  },
+  "resourcepacks": {
+    "title": "Resourcepacks",
+    "searchPlaceholder": "Cari resourcepack...",
+    "emptySearch": "Tidak ada resourcepack ditemukan. Coba kata kunci lain.",
+    "empty": "Tidak ada resourcepack tersedia.",
+    "installing": "Memasang...",
+    "installed": "Terpasang",
+    "failedInstall": "Gagal memasang resourcepack. Coba lagi.",
+    "successInstall": "Resourcepack berhasil dipasang!"
+  },
+  "addons": {
+    "title": "Bedrock Addons",
+    "searchPlaceholder": "Cari addon...",
+    "emptySearch": "Tidak ada addon ditemukan. Coba kata kunci lain.",
+    "empty": "Tidak ada addon tersedia.",
+    "installing": "Memasang...",
+    "installed": "Terpasang",
+    "failedInstall": "Gagal memasang addon. Coba lagi.",
+    "successInstall": "Addon berhasil dipasang!"
+  },
+  "common": {
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba lagi",
+    "cancel": "Batal",
+    "save": "Simpan",
+    "empty": "Tidak ada data",
+    "offline": "Offline",
+    "running": "Berjalan",
+    "starting": "Memulai",
+    "stopping": "Menghentikan",
+    "installed": "Terpasang"
+  },
+  "files": {
+    "title": "File Manager",
+    "empty": "Direktori ini kosong",
+    "error": "Gagal memuat file",
+    "name": "Nama",
+    "size": "Ukuran",
+    "modified": "Dimodifikasi",
+    "edit": "Edit File",
+    "save": "Simpan",
+    "saving": "Menyimpan...",
+    "upload": "Upload",
+    "create": "Buat",
+    "createFolder": "Buat Folder",
+    "rename": "Ubah Nama",
+    "delete": "Hapus",
+    "download": "Download",
+    "confirmDelete": "Yakin hapus \"{name}\"? Tindakan ini tidak dapat dibatalkan."
+  },
+  "backups": {
+    "title": "Backup",
+    "empty": "Belum ada backup",
+    "create": "Buat Backup",
+    "delete": "Hapus Backup",
+    "download": "Download",
+    "name": "Nama Backup",
+    "size": "Ukuran",
+    "status": "Status",
+    "inProgress": "Sedang Berjalan",
+    "completed": "Selesai",
+    "failed": "Gagal",
+    "locked": "Terkunci",
+    "ignoredFiles": "File yang Diabaikan",
+    "lockedDescription": "Backup terkunci tidak dapat dihapus"
+  },
+  "schedules": {
+    "title": "Jadwal",
+    "empty": "Belum ada jadwal",
+    "create": "Buat Jadwal",
+    "delete": "Hapus Jadwal",
+    "name": "Nama Jadwal",
+    "active": "Aktif",
+    "onlyWhenOnline": "Hanya saat online",
+    "nextRun": "Berikutnya",
+    "lastRun": "Terakhir",
+    "never": "Belum pernah",
+    "addTask": "Tambah Tugas",
+    "tasks": "Tugas",
+    "taskAction": "Aksi",
+    "taskPayload": "Payload",
+    "taskDelay": "Delay (detik)"
+  },
+  "startup": {
+    "title": "Startup",
+    "dockerImage": "Docker Image",
+    "startupCommand": "Startup Command",
+    "egg": "Egg",
+    "variableKey": "Key",
+    "variableValue": "Value",
+    "variableDescription": "Deskripsi",
+    "saveVariable": "Simpan",
+    "serverJarLocked": "Gunakan Egg Changer untuk mengubah server JAR"
+  },
+  "users": {
+    "title": "Pengguna",
+    "empty": "Belum ada subuser",
+    "add": "Tambah Subuser",
+    "edit": "Edit Izin",
+    "delete": "Hapus Subuser",
+    "email": "Email",
+    "permissions": "Izin"
+  },
+  "network": {
+    "title": "Jaringan",
+    "aliases": "Alias",
+    "primary": "Primary",
+    "setPrimary": "Jadikan Primary",
+    "notes": "Catatan",
+    "notesPlaceholder": "Tambah catatan...",
+    "notesSaved": "Catatan disimpan"
+  },
+  "databases": {
+    "title": "Database",
+    "empty": "Belum ada database",
+    "create": "Buat Database",
+    "delete": "Hapus Database",
+    "resetPassword": "Reset Password",
+    "name": "Nama Database",
+    "remote": "Remote Host",
+    "host": "Host",
+    "username": "Username",
+    "password": "Password",
+    "copied": "Disalin!",
+    "newPassword": "Password baru: {password}",
+    "confirmDelete": "Database {name} dan semua isinya akan dihapus permanen."
+  },
+  "eggChanger": {
+    "title": "Egg Changer",
+    "subtitle": "Pilih jenis server yang ingin kamu gunakan.",
+    "all": "Semua",
+    "changeEgg": "Ganti Egg",
+    "category": {
+      "java-plugin": "Plugin",
+      "java-modded": "Modded",
+      "java-modpack": "Modpack",
+      "java-hybrid": "Hybrid",
+      "bedrock": "Bedrock",
+      "crossplay": "Crossplay",
+      "proxy": "Proxy"
+    },
+    "warning": {
+      "title": "Ganti Egg ke {name}",
+      "description": "Mengganti egg akan MENGINSTAL ULANG server dan dapat menghapus semua file. Pastikan kamu sudah membackup data penting sebelum melanjutkan.",
+      "checkbox": "Saya sudah membackup data server dan mengerti bahwa semua file mungkin akan terhapus",
+      "cancel": "Batal",
+      "confirm": "Ganti Egg",
+      "changing": "Mengganti..."
+    },
+    "empty": "Tidak ada egg tersedia untuk kategori ini.",
+    "success": "Server berhasil diubah ke {name}. Server akan diinstal ulang.",
+    "error": "Gagal mengganti egg. Server tidak diubah."
+  }
+}
